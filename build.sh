@@ -1,1 +1,1 @@
-echo "Building branch: $BRANCH_NAME"
+echo 'DEV branch build'
